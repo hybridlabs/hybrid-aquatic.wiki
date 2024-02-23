@@ -3,4 +3,4 @@
 Mahi Mahi are a medium sized schooling fish that spawns in regular and deep oceans and lukewarm oceans. They are completely passive towards the player and other creatures.
 Mahi Mahi will occasionally jump out of the water when they are near the surface.
 
-When killed, Mahi Mahi will drop themselves as an item, which can be crafted into a fish steak.
+Mahi Mahi have 8HP and will drop a Mahi Mahi item when killed, which can be crafted into 1 fish steak.

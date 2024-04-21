@@ -13,7 +13,6 @@ Triggerfish are a passive fish that swims around looking for food.
 
 ## Food Chain
 ### Prey:
-* Nautilus
 * Sea Urchin
 * Crustaceans
 ### Predators:

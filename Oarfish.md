@@ -1,9 +1,9 @@
 ![oarfish](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/15ee4aa9-5778-40b8-9ffd-fc89f40b6490)
 
 ## Biomes
-* Ocean
 * Deep Ocean
 * Deep Lukewarm Ocean
+* Deep Cold Ocean
 
 ## Behaviour
 Oarfish are a passive fish that swims around looking for food.

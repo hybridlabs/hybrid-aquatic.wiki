@@ -1,5 +1,28 @@
 ![anglerfish](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/13ee506f-65ec-45d5-b6db-7cb248bd6d4d)
 
-Anglerfish are a small fish that spawns in regular and deep oceans and lukewarm oceans. They are completely passive towards the player and other creatures. 
+## Biomes
+* Ocean
+* Deep Ocean
+* Lukewarm Ocean
+* Deep Lukewarm Ocean
+* Warm Ocean
+* Cold Ocean
+* Deep Cold Ocean
+* Frozen Ocean
+* Deep Frozen Ocean
 
-Anglerfish have 8HP and will drop an Anglerfish item when killed, which can be crafted into 1 fish meat. They also drop 1 Glow Slime.
+## Behaviour
+Anglerfish are a passive deep-sea fish that swims around looking for food. They glow in the dark.
+
+## Drops
+* 1 Glow Slime
+* 1 Anglerfish (Item)
+
+## Food Chain
+### Prey:
+* Flashlight Fish
+* Cod
+* Salmon
+* Tropical Fish
+### Predators:
+* None (As of now)

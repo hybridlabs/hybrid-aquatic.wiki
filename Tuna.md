@@ -6,10 +6,10 @@
 * Deep Lukewarm Ocean
 
 ## Behaviour
-Yellowfin Tuna are a passive schooling fish. They may jump out of the water when they are near the surface.
+Tuna are a passive schooling fish. They may jump out of the water when they are near the surface.
 
 ## Drops
-* 1 Yellowfin Tuna (Item)
+* 1 Tuna (Item)
 
 ## Food Chain
 ### Prey:

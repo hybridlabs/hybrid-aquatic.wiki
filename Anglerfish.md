@@ -4,6 +4,7 @@
 | Health      | 2.0|
 | Behaviour   | Passive|
 | Mob Type    | Aquatic|
+| Category | Small Fish |
 | Hitbox Size | 0.4*0.35|
 | Speed       | 0.25|
 | Damage      | 1.0        |

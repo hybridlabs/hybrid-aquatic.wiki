@@ -15,7 +15,7 @@ Stonefish spawn in bright underwater environments in Warm Oceans, between 4-24 b
 ## Drops
 | Item| Chance| Quantity |
 | ----------- | ----------- | ----------- |
-| Lionfish | 100%        | 1       |
+| Stonefish | 100%        | 1       |
 ***
 ## Behaviour
 Stonefish tend to swim alone, exploring the coral reef. When hungry, they will chase and hunt fish in the small fish category.

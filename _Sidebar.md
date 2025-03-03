@@ -1,7 +1,10 @@
-### **Entities**
+
 <details>
-<summary>Fish</summary>
+<summary>Entities</summary>
 <br>
+<details>
+
+<summary>Fish</summary>
 
 [Anglerfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Anglerfish)
 
@@ -21,21 +24,17 @@
 </details>
 <details>
 <summary>Sharks</summary>
-<br>
 
 </details>
 <details>
 <summary>Crustaceans</summary>
-<br>
 
 </details>
 <details>
 <summary>Critters</summary>
-<br>
 
 </details>
 <details>
 <summary>Jellyfish</summary>
-<br>
 
 </details>

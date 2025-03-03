@@ -1,5 +1,8 @@
 ## **Entities**
-### **Fish**
+<details>
+<summary>Fish</summary>
+<br>
+
 [Anglerfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Anglerfish)
 
 [Toadfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Toadfish)
@@ -15,3 +18,4 @@
 [Tuna](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tuna)
 
 [Sunfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sunfish)
+</details>

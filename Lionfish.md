@@ -1,22 +1,23 @@
-![lionfish](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/b5cc2696-97a7-499e-a5d8-8546c0e11172)
-
-## Biomes
-* Warm Ocean
-* Lukewarm Ocean
-
-## Behaviour
-Lionfish are a passive predatory fish. They inflict poison and nausea when attacked.
-
+## Lionfish
+| Attributes|  |
+| ----------- | ----------- |
+| Health      | 6.0|
+| Behaviour   | Passive|
+| Mob Type    | Aquatic|
+| Category | Medium Fish |
+| Hitbox Size | 0.4*0.35|
+| Speed       | 0.5|
+| Damage      | 3.0        |
+***
+## Spawning
+Lionfish spawn in bright underwater environments in Warm Oceans, between 4-24 blocks below sea level, in groups of 1-2.
+***
 ## Drops
-* 1 Lionfish (Item)
-
-## Food Chain
-### Prey:
-* Clownfish
-* Blue Tang
-* Unicorn Fish
-* Flashlight Fish
-* Crustaceans
-### Predators:
-* Moray Eel
-* Thresher Shark
+| Item| Chance| Quantity |
+| ----------- | ----------- | ----------- |
+| Lionfish | 100%        | 1       |
+***
+## Behaviour
+Lionfish tend to swim alone, exploring the coral reef. When hungry, they will chase and hunt fish in the small fish category.
+Lionfish will swim away from any large fish or sharks.
+When attacked with an empty hand, Lionfish inflict Poison and Nausea for 10 seconds.

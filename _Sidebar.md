@@ -1,4 +1,4 @@
-## **Entities**
+### **Entities**
 <details>
 <summary>Fish</summary>
 <br>
@@ -18,4 +18,24 @@
 [Tuna](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tuna)
 
 [Sunfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sunfish)
+</details>
+<details>
+<summary>Sharks</summary>
+<br>
+
+</details>
+<details>
+<summary>Crustaceans</summary>
+<br>
+
+</details>
+<details>
+<summary>Critters</summary>
+<br>
+
+</details>
+<details>
+<summary>Jellyfish</summary>
+<br>
+
 </details>

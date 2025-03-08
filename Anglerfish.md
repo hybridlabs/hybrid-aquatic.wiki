@@ -1,5 +1,5 @@
 ## Anglerfish
-|  Variants |   |
+|  Variants | Appearance |
 | ----------- | ----------- |
 | Anglerfish | ![image](https://github.com/user-attachments/assets/783e9787-6c4c-416e-80cc-4b174b5db2df)|
 

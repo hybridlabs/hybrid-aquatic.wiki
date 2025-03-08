@@ -15,7 +15,7 @@ Tuna spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oc
 ## Drops
 | Variant | Item| Chance| Quantity |
 | ----------- | ----------- | ----------- | ----------- |
-| Yellowgin Tuna | Yellowfin Tuna | 100%        | 1       |
+| Yellowfin Tuna | Yellowfin Tuna | 100%        | 1       |
 | Bluefin Tuna | Bluefin Tuna| 100%        | 1       |
 ***
 ## Behaviour

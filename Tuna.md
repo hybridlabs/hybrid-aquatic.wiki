@@ -1,25 +1,24 @@
-![yellowfin_tuna](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/007ab4d7-9353-46cf-a326-4d8522d2fce5)
-
-## Biomes
-* Ocean
-* Deep Ocean
-* Deep Lukewarm Ocean
-
-## Behaviour
-Tuna are a passive schooling fish. They may jump out of the water when they are near the surface.
-
+## Tuna
+| Attributes|  |
+| ----------- | ----------- |
+| Health      | 10.0|
+| Behaviour   | Passive|
+| Mob Type    | Aquatic|
+| Category | Large Fish |
+| Hitbox Size | 1.0*0.7|
+| Speed       | 0.7|
+| Damage      | 5.0        |
+***
+## Spawning
+Tuna spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans.
+***
 ## Drops
-* 1 Tuna (Item)
-
-## Food Chain
-### Prey:
-* Firefly Squid
-* Flashlight Fish
-* Cod
-* Salmon
-* Tropical Fish
-* Squid
-### Predators:
-* Great White Shark
-* Tiger Shark
-* Bull Shark
+| Variant | Item| Chance| Quantity |
+| ----------- | ----------- | ----------- | ----------- |
+| Yellowgin Tuna | Yellowfin Tuna | 100%        | 1       |
+| Bluefin Tuna | Bluefin Tuna| 100%        | 1       |
+***
+## Behaviour
+Tuna are a large schooling fish that swims around over deep water, occasionally jumping out of the water.
+When hungry, tuna will hunt any small prey or cephalopods.
+Tuna will swim away from any nearby sharks.

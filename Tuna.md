@@ -1,8 +1,8 @@
 ## Tuna
-|  Variants |   |
-| ----------- | ----------- |
-| Yellowfin Tuna | ![image](https://github.com/user-attachments/assets/c7972b91-a671-4e0a-b823-73e3125e4d8a)|
-| Bluefin Tuna | ![image](https://github.com/user-attachments/assets/bba7de81-713f-4190-b91d-71b3588f2c08)|
+|  Variants | Biome |  |
+| ----------- | ----------- | ----------- | 
+| Yellowfin Tuna | Deep Ocean, Deep Lukewarm Ocean | ![image](https://github.com/user-attachments/assets/c7972b91-a671-4e0a-b823-73e3125e4d8a)|
+| Bluefin Tuna | Deep Ocean | ![image](https://github.com/user-attachments/assets/bba7de81-713f-4190-b91d-71b3588f2c08)|
 
 |  Attributes |  |
 | ----------- | ----------- |

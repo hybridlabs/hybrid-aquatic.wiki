@@ -1,41 +1,23 @@
-# Ocean Sunfish
-![sunfish_ocean](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/c4334d0b-ba4d-40b0-a99b-d1c69ec5aebf)
-## Biomes
-* Deep Lukewarm Ocean
-
+## Sunfish
+| Attributes|  |
+| ----------- | ----------- |
+| Health      | 12.0|
+| Behaviour   | Passive|
+| Mob Type    | Aquatic|
+| Category | Large Fish |
+| Hitbox Size | 1.25*2.0|
+| Speed       | 0.7|
+| Damage      | 2.0        |
+***
+## Spawning
+Sunfish spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans.
+***
 ## Drops
-* 2-3 Raw Fish Steak
-
-# Sharptail Sunfish
-![sunfish_sharptail](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/07e292fe-53cc-483f-b223-5fdedc90a8b0)
-## Biomes
-* Ocean
-
-## Drops
-* 2-3 Raw Fish Steak
-
-# Hoodwinker Sunfish
-![sunfish_hoodwinker](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/1e05296c-d1d9-45e2-86e8-17d380c3f97a)
-## Biomes
-* Ocean
-
-## Drops
-* 2-3 Raw Fish Steak
-
+| Variant | Item| Chance| Quantity |
+| ----------- | ----------- | ----------- | ----------- |
+| Sunfish | Sunfish | 100%        | 1       |
+***
 ## Behaviour
-Sunfish are a passive fish that swims around looking for food.
-They are highly resistant to knockback.
-
-## Food Chain
-### Prey:
-* Barrel Jellyfish
-* Blue Jellyfish
-* Compass Jellyfish
-* Cauliflower Jellyfish
-* Fried Egg Jellyfish
-* Sea Nettle
-### Predators:
-* Great White Shark
-* Tiger Shark
-* Bull Shark
-
+Sunfish are a large solitary fish that swims around over deep water, occasionally jumping out of the water.
+When hungry, sunfish will hunt jellyfish.
+Sunfish will swim away from any nearby sharks.

@@ -21,6 +21,7 @@
 [Tuna](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tuna)
 
 [Sunfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sunfish)
+
 </details>
 <details>
 <summary>Sharks</summary>
@@ -31,7 +32,9 @@
 
 </details>
 <details>
-<summary>Critters</summary>
+<summary>Critter</summary>
+
+[Nudibranch](https://github.com/hybridlabs/hybrid-aquatic/wiki/Nudibranch)
 
 </details>
 <details>

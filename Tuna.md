@@ -10,7 +10,7 @@
 | Damage      | 5.0        |
 ***
 ## Spawning
-Tuna spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans.
+Tuna spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans, between 4-24 blocks below sea level, in groups of 1-3.
 ***
 ## Drops
 | Variant | Item| Chance| Quantity |

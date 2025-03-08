@@ -10,7 +10,7 @@
 | Damage      | 2.0        |
 ***
 ## Spawning
-Sunfish spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans.
+Sunfish spawn in bright underwater environments in Deep Oceans and Deep Lukewarm Oceans, between 4-24 blocks below sea level, in groups of 1.
 ***
 ## Drops
 | Variant | Item| Chance| Quantity |

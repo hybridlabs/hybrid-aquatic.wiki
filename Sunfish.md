@@ -1,4 +1,8 @@
 ## Sunfish
+|  Variant | Appearance | Variant | Appearance | Variant | Appearance |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+| Ocean | ![image](https://github.com/user-attachments/assets/7e4e1ead-504e-4c23-b620-ab17362c35cf)| Sharptail | ![image](https://github.com/user-attachments/assets/d6c26c80-6cfc-49dc-86a0-c79d6db3f267)| Hoodwinker | ![image](https://github.com/user-attachments/assets/deb473ae-5a87-4033-920c-ce66108a4301)|
+
 | Attributes|  |
 | ----------- | ----------- |
 | Health      | 12.0|

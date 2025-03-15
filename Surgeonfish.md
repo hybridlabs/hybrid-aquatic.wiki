@@ -1,4 +1,10 @@
 ## Surgeonfish
+|  Variant | Appearance | Variant | Appearance | Variant | Appearance |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+| Orangeshoulder |![image](https://github.com/user-attachments/assets/b4bf6f20-756e-4606-b69c-3e36191daee0) | Sohal |![image](https://github.com/user-attachments/assets/07f39e2a-c1a7-4d4e-8bd1-857889c9e274)| Lined| ![image](https://github.com/user-attachments/assets/a1918aeb-7948-4e3c-85d5-377affcc5f4d)|
+| Blue Tang | ![image](https://github.com/user-attachments/assets/5f01433d-b3b8-48c1-a4a8-4907289b7f5e) | Powder Blue Tang |![image](https://github.com/user-attachments/assets/48d9885e-be6c-4709-b822-e15e9b200701) | Yellow Tang | ![image](https://github.com/user-attachments/assets/5896378d-d2c8-45b6-84dc-dbc2a3c3afb7)|
+| Unicornfish | ![image](https://github.com/user-attachments/assets/03cbc87d-a4c0-4281-afc8-c63094537a39) | | | | |
+
 | Attributes|  |
 | ----------- | ----------- |
 | Health      | 3.0|

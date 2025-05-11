@@ -16,7 +16,7 @@
 | Damage      | 2.0 |
 ***
 ## Spawning
-Nudibranchs spawn in all underwater environments, on the seafloor, in groups of 1-2.
+Nudibranchs spawn in all ocean biomes, on the seafloor, in groups of 1-2.
 ***
 ## Drops
 | Item| Chance| Quantity |

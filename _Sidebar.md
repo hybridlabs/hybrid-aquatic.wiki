@@ -8,6 +8,8 @@
 
 [Anglerfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Anglerfish)
 
+[African Butterflyfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/African-Butterflyfish)
+
 [Toadfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Toadfish)
 
 [Stonefish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Stonefish)

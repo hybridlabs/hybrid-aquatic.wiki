@@ -5,13 +5,12 @@
 
 | Attributes |  |
 | ----------- | ----------- |
-| Health      | 2.0|
-| Behaviour   | Passive|
-| Mob Type    | Aquatic|
+| Health      | 2.0 |
+| Behaviour   | Passive |
+| Mob Type    | Aquatic |
 | Category | Small Fish |
-| Hitbox Size | 0.4*0.35|
-| Speed       | 0.25|
-| Damage      | 1.0        |
+| Speed       | 0.25 |
+| Damage      | 1.0 |
 ***
 ## Spawning
 Anglerfish spawn in dark underwater environments, between 24-128 blocks below sea level, in groups of 1-2.

@@ -1,20 +1,20 @@
-![oarfish](https://github.com/hybridlabs/hybrid-aquatic/assets/132279944/15ee4aa9-5778-40b8-9ffd-fc89f40b6490)
+<img width="885" height="539" alt="image" src="https://github.com/user-attachments/assets/2f7de4d8-0876-47d4-815f-2cbf75718ed8" />
 
 ## Biomes
 * Deep Ocean
 * Deep Lukewarm Ocean
-* Deep Cold Ocean
 
 ## Behaviour
-Oarfish are a passive fish that swims around looking for food.
+Oarfish are a passive, deep sea fish that swims around deep oceans and deep lukewarm oceans. When hungry, oarfish will swim upright and begin filter-feeding until their hunger is filled.
+
+Additionally, oarfish may spawn near the surface during thunderstorms.
 
 ## Drops
-* 2-3 Raw Fish Steak
+* Oarfish [Item]
 
 ## Food Chain
 ### Prey:
-* Firefly Squid 
-* Squid
+* None
 ### Predators:
 * Great White Shark
 * Tiger Shark

@@ -1,4 +1,4 @@
-<img width="1542" height="950" alt="Manta Rays" src="https://github.com/user-attachments/assets/de95d8ec-39f8-41a9-af20-3b2375b7090f" />
+<img width="885" height="545" alt="Manta Rays" src="https://github.com/user-attachments/assets/169a1b05-cc7c-4100-a2d4-05820e8b8c75" />
 
 ## Biomes
 * Deep Ocean

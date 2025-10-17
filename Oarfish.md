@@ -1,5 +1,7 @@
 <img width="885" height="539" alt="image" src="https://github.com/user-attachments/assets/2f7de4d8-0876-47d4-815f-2cbf75718ed8" />
 
+***
+
 | Attributes  |  |
 | ----------- | ----------- |
 | Health      | 12.0 |

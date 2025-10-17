@@ -1,4 +1,3 @@
-## Anglerfish
 <img width="312" height="273" alt="image" src="https://github.com/user-attachments/assets/588d591f-51bf-4c86-9708-af81cdf98a9a" />
 
 ***

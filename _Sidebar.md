@@ -22,6 +22,8 @@
 
 [Tuna](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tuna)
 
+[Manta Ray](https://github.com/hybridlabs/hybrid-aquatic/wiki/Manta-Ray)
+
 [Sunfish](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sunfish)
 
 </details>

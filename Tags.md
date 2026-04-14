@@ -1,5 +1,7 @@
 This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more. These tags also include mobs, items, and biomes from other mods.
 
+Links to all compatible mods are located at the bottom of the page.
+
 # Entity Tags
 
 ### Food Chain Entity Tags
@@ -708,3 +710,10 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 ## Item Tags:
 
 ## Biome Tags:
+
+## Compatible Mod Links:
+
+* [Rainbow Reef](https://www.curseforge.com/minecraft/mc-mods/rainbow-reef)
+* [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+* [Spawn](https://www.curseforge.com/minecraft/mc-mods/spawn-mod)
+* [Wonderous Sea](https://www.curseforge.com/minecraft/mc-mods/wonderous-sea-endlessocean)

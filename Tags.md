@@ -1,7 +1,8 @@
 This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more. These tags also include mobs, items, and biomes from other mods.
 
-## Entity Tags
+# Entity Tags
 
+### Food Chain Entity Tags
 <details>
 <summary>Bait Fish</summary>
 
@@ -76,7 +77,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Moony [Fintastic]
 * Pleco [Fintastic]
 
-* Angler Fish [Spawn]
+* Anglerfish [Spawn]
 * Seahorse [Spawn]
 * Herring [Spawn]
 
@@ -175,6 +176,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 </details>
 
+### Crustacean Entity Tags
 <details>
 <summary>All Crustaceans</summary>
 
@@ -199,7 +201,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Hermit Crab [Hybrid Aquatic]
 * Horseshoe Crab [Hybrid Aquatic]
 * Lightfoot Crab [Hybrid Aquatic]
-* Spider Crab [Hybrid Aquatic]
+* Spider Crab [Hybrid Aquatic]f
 * Vampire Crab [Hybrid Aquatic]
 * Yeti Crab [Hybrid Aquatic]
 
@@ -236,6 +238,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 </details>
 
+### Cephalopod Entity Tags
 <details>
 <summary>All Cephalopods</summary>
 
@@ -275,6 +278,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 </details>
 
+### Fish Entity Tags
 <details>
 <summary>All Fish</summary>
 
@@ -296,6 +300,201 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 </details>
 
+<details>
+<summary>Reef Fish</summary>
+
+* Blowfish [Hybrid Aquatic]
+* Boxfish [Hybrid Aquatic]
+* Clownfish [Hybrid Aquatic]
+* Garden Eel [Hybrid Aquatic]
+* Damselfish [Hybrid Aquatic]
+* Flying Fish [Hybrid Aquatic]
+* Lionfish [Hybrid Aquatic]
+* Moray Eel [Hybrid Aquatic]
+* Needlefish [Hybrid Aquatic]
+* Parrotfish [Hybrid Aquatic]
+* Seahorse [Hybrid Aquatic]
+* Squirrelfish [Hybrid Aquatic]
+* Stonefish [Hybrid Aquatic]
+* Surgeonfish [Hybrid Aquatic]
+* Triggerfish [Hybrid Aquatic]
+* Trevally [Hybrid Aquatic]
+* Wrasse [Hybrid Aquatic]
+
+* Tropical Fish [Minecraft]
+
+* Flying Fish [Alex's Mobs]
+
+* Angelfish [Bountiful Critters]
+
+* Seahorse [Spawn]
+
+* Angelfish [Rainbow Reef]
+* Basslet [Rainbow Reef]
+* Boxfish [Rainbow Reef]
+* Butterflyfish [Rainbow Reef]
+* Clownfish [Rainbow Reef]
+* Dwarf Angelfish [Rainbow Reef]
+* Goby [Rainbow Reef]
+* Hogfish [Rainbow Reef]
+* Moorish Idol [Rainbow Reef]
+* Parrotfish [Rainbow Reef]
+* Pipefish [Rainbow Reef]
+* Ray [Rainbow Reef]
+* Seahorse [Rainbow Reef]
+* Tang [Rainbow Reef]
+
+* Tiger Scatfish [Wonderous Sea]
+* Threadfin Lookdown [Wonderous Sea]
+* Teira Spadefish [Wonderous Sea]
+* Atlantic Spadefish [Wonderous Sea]
+* Golden Spadefish [Wonderous Sea]
+* Pacific Spadefish [Wonderous Sea]
+* Pinnate Spadefish [Wonderous Sea]
+* Orbicular Spadefish [Wonderous Sea]
+
+</details>
+
+<details>
+<summary>Ray</summary>
+
+* Stingray [Hybrid Aquatic]
+* Manta Ray [Hybrid Aquatic]
+
+* Stingray [Bountiful Critters]
+* Ray [Rainbow Reef]
+
+</details>
+
+<details>
+<summary>Deep Fish</summary>
+
+* Anglerfish [Hybrid Aquatic]
+* Barreleye [Hybrid Aquatic]
+* Coelacanth [Hybrid Aquatic]
+* Slickhead [Hybrid Aquatic]
+* Dragonfish [Hybrid Aquatic]
+* Fangtooth [Hybrid Aquatic]
+* Flashlight Fish [Hybrid Aquatic]
+* Hatchetfish [Hybrid Aquatic]
+* Tripod Fish [Hybrid Aquatic]
+* John Dory [Hybrid Aquatic]
+* Oarfish [Hybrid Aquatic]
+* Ratfish [Hybrid Aquatic]
+* Sea Angel [Hybrid Aquatic]
+* Snailfish [Hybrid Aquatic]
+* Viperfish [Hybrid Aquatic]
+
+* Angler Fish [Spawn]
+
+* Coelacanth [Fintastic]
+
+* Blobfish [Alex's Mobs]
+
+* Tripodfish [Alex's Caves]
+* Lanternfish [Alex's Caves]
+* Gossamer Worm [Alex's Caves]
+
+* Barreleye [Bountiful Critters]
+
+</details>
+
+<details>
+<summary>River Fish</summary>
+
+* Carp [Hybrid Aquatic]
+* Shiner [Hybrid Aquatic]
+* Sunfish [Hybrid Aquatic]
+* Trout [Hybrid Aquatic]
+
+* Cod [Minecraft]
+* Salmon [Minecraft]
+
+* Catfish [Fintastic]
+* Minnow [Fintastic]
+* Freshwater Shark [Fintastic]
+
+* Catfish [Alex's Mobs]
+
+</details>
+
+<details>
+<summary>Tropical River Fish</summary>
+
+* African Butterflyfish [Hybrid Aquatic]
+* Danio [Hybrid Aquatic]
+* Discus [Hybrid Aquatic]
+* Corydora [Hybrid Aquatic]
+* Golden Dorado [Hybrid Aquatic]
+* Gourami [Hybrid Aquatic]
+* Oscar [Hybrid Aquatic]
+* Piranha [Hybrid Aquatic]
+* Pleco [Hybrid Aquatic]
+* Tetra [Hybrid Aquatic]
+* Tiger Barb [Hybrid Aquatic]
+
+* Catfish [Fintastic]
+* Minnow [Fintastic]
+* Freshwater Shark [Fintastic]
+* Arapaima [Fintastic]
+* Pleco [Fintastic]
+* Guppy [Fintastic]
+
+* Neon Tetra [Bountiful Critters]
+
+</details>
+
+<details>
+<summary>Swamp Fish</summary>
+
+* Tiger Barb [Hybrid Aquatic]
+* Pleco [Hybrid Aquatic]
+* Betta [Hybrid Aquatic]
+
+* Featherback [Fintastic]
+* Catfish [Fintastic]
+* Minnow [Fintastic]
+* Pleco [Fintastic]
+* Guppy [Fintastic]
+
+* Catfish [Alex's Mobs]
+
+</details>
+
+<details>
+<summary>Mangrove Fish</summary>
+
+* African Butterflyfish [Hybrid Aquatic]
+* Tetra [Hybrid Aquatic]
+* Tiger Barb [Hybrid Aquatic]
+* Gourami [Hybrid Aquatic]
+* Pleco [Hybrid Aquatic]
+* Discus [Hybrid Aquatic]
+* Oscar [Hybrid Aquatic]
+* Danio [Hybrid Aquatic]
+* Betta [Hybrid Aquatic]
+
+* Featherback [Fintastic]
+* Catfish [Fintastic]
+* Minnow [Fintastic]
+* Pleco [Fintastic]
+* Guppy [Fintastic]
+
+* Catfish [Alex's Mobs]
+* Mudskipper [Alex's Mobs]
+
+* Tiger Scatfish [Wonderous Sea]
+* Threadfin Lookdown [Wonderous Sea]
+* Teira Spadefish [Wonderous Sea]
+* Atlantic Spadefish [Wonderous Sea]
+* Golden Spadefish [Wonderous Sea]
+* Pacific Spadefish [Wonderous Sea]
+* Pinnate Spadefish [Wonderous Sea]
+* Orbicular Spadefish [Wonderous Sea]
+
+</details>
+
+### Shark Entity Tags
 <details>
 <summary>All Sharks</summary>
 
@@ -340,6 +539,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 </details>
 
+### Mammal Entity Tags
 <details>
 <summary>All Mammals</summary>
 
@@ -380,55 +580,30 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Orca [Alex's Mobs]
 
 * Bottlenose Dolphin [Wonderous Sea]
-* Baby Bottlenose Dolphin [Wonderous Sea]
 * Burmeister Porpoise [Wonderous Sea]
-* Baby Burmeister Porpoise [Wonderous Sea]
 * Chilean Dolphin [Wonderous Sea]
-* Baby Chilean Dolphin [Wonderous Sea]
 * Clymene Dolphin [Wonderous Sea]
-* Baby Clymene Dolphin [Wonderous Sea]
 * Commersons Dolphin [Wonderous Sea]
-* Baby Commersons Dolphin [Wonderous Sea]
 * Common Dolphin [Wonderous Sea]
-* Baby Common Dolphin [Wonderous Sea]
 * Dalls Porpoise [Wonderous Sea]
-* Baby Dalls Porpoise [Wonderous Sea]
 * Dusky Dolphin [Wonderous Sea]
-* Baby Dusky Dolphin [Wonderous Sea]
 * Finless Porpoise [Wonderous Sea]
-* Baby Finless Porpoise [Wonderous Sea]
 * Harbor Porpoise [Wonderous Sea]
-* Baby Harbor Porpoise [Wonderous Sea]
 * Heavisides Dolphin [Wonderous Sea]
-* Baby Heavisides Dolphin [Wonderous Sea]
 * Hectors Dolphin [Wonderous Sea]
-* Baby Hectors Dolphin [Wonderous Sea]
 * Hourglass Dolphin [Wonderous Sea]
-* Baby Hourglass Dolphin [Wonderous Sea]
 * Narwhal [Wonderous Sea]
-* Baby Narwhal [Wonderous Sea]
 * Pacific White-Sided Dolphin [Wonderous Sea]
-* Baby Pacific White-Sided Dolphin [Wonderous Sea]
 * Peales Dolphin [Wonderous Sea]
-* Baby Peales Dolphin [Wonderous Sea]
 * Rissos Dolphin [Wonderous Sea]
-* Baby Rissos Dolphin [Wonderous Sea]
 * Southern Right Whale Dolphin [Wonderous Sea]
-* Baby Southern Right Whale Dolphin [Wonderous Sea]
 * Spectacled Porpoise [Wonderous Sea]
-* Baby Spectacled Porpoise [Wonderous Sea]
 * Spinner Dolphin [Wonderous Sea]
-* Baby Spinner Dolphin [Wonderous Sea]
 * Spotted Dolphin [Wonderous Sea]
-* Baby Spotted Dolphin [Wonderous Sea]
 * Striped Dolphin [Wonderous Sea]
-* Baby Striped Dolphin [Wonderous Sea]
 * Tucuxi [Wonderous Sea]
-* Baby Tucuxi [Wonderous Sea]
 * Vaquita [Wonderous Sea]
-* Baby Vaquita [Wonderous Sea]
 * White-Beaked Dolphin [Wonderous Sea]
-* Baby White-Beaked Dolphin [Wonderous Sea]
 
 </details>
 
@@ -440,23 +615,14 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Humpback Whale [Bountiful Critters]
 
 * Beluga Whale [Wonderous Sea]
-* Baby Beluga Whale [Wonderous Sea]
 * Bottlenose Whale [Wonderous Sea]
-* Baby Bottlenose Whale [Wonderous Sea]
 * Minke Whale [Wonderous Sea]
-* Baby Minke Whale [Wonderous Sea]
 * Humpback Whale [Wonderous Sea]
-* Baby Humpback Whale [Wonderous Sea]
 * Gray Whale [Wonderous Sea]
-* Baby Gray Whale [Wonderous Sea]
 * Right Whale [Wonderous Sea]
-* Baby Right Whale [Wonderous Sea]
 * Bowhead Whale [Wonderous Sea]
-* Baby Bowhead Whale [Wonderous Sea]
 * Fin Whale [Wonderous Sea]
-* Baby Fin Whale [Wonderous Sea]
 * Blue Whale [Wonderous Sea]
-* Baby Blue Whale [Wonderous Sea]
 * Ancient Mother [Wonderous Sea]
 
 </details>

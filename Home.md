@@ -1,1 +1,1 @@
-Welcome to the Hybrid Aquatic wiki!
+Welcome to the Hybrid Aquatic Wiki, currently under construction. The wiki will be properly worked on with the release of our 1.6 update.

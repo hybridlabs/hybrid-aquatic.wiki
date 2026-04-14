@@ -3,6 +3,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 Links to all compatible mods are located at the bottom of the page.
 
 # Entity Tags
+<details>
+<summary>Reveal</summary>
 
 ### Food Chain Entity Tags
 <details>
@@ -642,6 +644,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Jellyfish [Rainbow Reef]
 * Comb Jelly [Alex's Mobs]
 
+</details>
 </details>
 </details>
 </details>

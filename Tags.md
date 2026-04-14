@@ -39,7 +39,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Tetra [Hybrid Aquatic]
 * Danio [Hybrid Aquatic]
 * Tiger Barb [Hybrid Aquatic]
-* Surgeonfish [Hybrid Aquatic]
+* [Surgeonfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Surgeonfish)
 * Discus [Hybrid Aquatic]
 * Corydora [Hybrid Aquatic]
 * Damselfish [Hybrid Aquatic]
@@ -161,7 +161,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 * Stonefish [Hybrid Aquatic]
 * Lionfish [Hybrid Aquatic]
-* Blowfish [Hybrid Aquatic]
+* [Blowfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Blowfish)
 * Pufferfish [Minecraft]
 
 </details>
@@ -311,7 +311,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>Reef Fish</summary>
 
-* Blowfish [Hybrid Aquatic]
+* [Blowfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Blowfish)
 * Boxfish [Hybrid Aquatic]
 * Clownfish [Hybrid Aquatic]
 * Garden Eel [Hybrid Aquatic]
@@ -324,7 +324,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Seahorse [Hybrid Aquatic]
 * Squirrelfish [Hybrid Aquatic]
 * Stonefish [Hybrid Aquatic]
-* Surgeonfish [Hybrid Aquatic]
+* [Surgeonfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Surgeonfish)
 * Triggerfish [Hybrid Aquatic]
 * Trevally [Hybrid Aquatic]
 * Wrasse [Hybrid Aquatic]
@@ -377,7 +377,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>Deep Fish</summary>
 
-* Anglerfish [Hybrid Aquatic]
+* [Anglerfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Anglerfish)
 * Barreleye [Hybrid Aquatic]
 * Coelacanth [Hybrid Aquatic]
 * Slickhead [Hybrid Aquatic]
@@ -387,7 +387,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Hatchetfish [Hybrid Aquatic]
 * Tripod Fish [Hybrid Aquatic]
 * John Dory [Hybrid Aquatic]
-* Oarfish [Hybrid Aquatic]
+* [Oarfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Oarfish)
 * Ratfish [Hybrid Aquatic]
 * Sea Angel [Hybrid Aquatic]
 * Snailfish [Hybrid Aquatic]
@@ -429,7 +429,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>Tropical River Fish</summary>
 
-* African Butterflyfish [Hybrid Aquatic]
+* [African Butterflyfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/African-Butterflyfish)
 * Danio [Hybrid Aquatic]
 * Discus [Hybrid Aquatic]
 * Corydora [Hybrid Aquatic]
@@ -472,7 +472,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>Mangrove Fish</summary>
 
-* African Butterflyfish [Hybrid Aquatic]
+* [African Butterflyfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/African-Butterflyfish)
 * Tetra [Hybrid Aquatic]
 * Tiger Barb [Hybrid Aquatic]
 * Gourami [Hybrid Aquatic]

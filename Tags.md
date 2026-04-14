@@ -7,7 +7,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Reveal</summary>
 
-### Food Chain Entity Tags
+## Food Chain Entity Tags
 <details>
 <summary>Bait Fish</summary>
 

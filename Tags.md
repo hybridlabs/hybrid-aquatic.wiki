@@ -650,9 +650,9 @@ Links to all compatible mods are located at the bottom of the page.
 </details>
 </details>
 
-## Item Tags:
+# Item Tags
 
-## Biome Tags:
+# Biome Tags
 <details>
 <summary>Reveal</summary>
 

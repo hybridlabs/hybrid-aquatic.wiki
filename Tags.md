@@ -52,11 +52,9 @@ Links to all compatible mods are located at the bottom of the page.
 * Squirrelfish [Hybrid Aquatic]
 * [Stonefish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Stonefish)
 * Pupfish [Hybrid Aquatic]
-
 * Salmon [Minecraft]
 * Cod [Minecraft]
 * Tropical Fish [Minecraft]
-
 * Clownfish [Rainbow Reef]
 * Basslet [Rainbow Reef]
 * Boxfish [Rainbow Reef]
@@ -67,26 +65,21 @@ Links to all compatible mods are located at the bottom of the page.
 * Dwarf Angelfish [Rainbow Reef]
 * Butterflyfish [Rainbow Reef]
 * Moorish Idol [Rainbow Reef]
-
 * Angelfish [Bountiful Critters]
 * Flounder [Bountiful Critters]
 * Neon Tetra [Bountiful Critters]
 * Barreleye [Bountiful Critters]
-
 * Gourami [Fintastic]
 * Guppy [Fintastic]
 * Minnow [Fintastic]
 * Moony [Fintastic]
 * Pleco [Fintastic]
-
 * Anglerfish [Spawn]
 * Seahorse [Spawn]
 * Herring [Spawn]
-
 * Mudskipper [Alex's Mobs]
 * Devils Hole Pupfish [Alex's Mobs]
 * Flying Fish [Alex's Mobs]
-
 * Lanternfish [Alex's Caves]
 
 </details>
@@ -109,19 +102,14 @@ Links to all compatible mods are located at the bottom of the page.
 * Moray Eel [Hybrid Aquatic]
 * John Dory [Hybrid Aquatic]
 * Lantern Shark [Hybrid Aquatic]
-
 * Angelfish [Rainbow Reef]
 * Hogfish [Rainbow Reef]
 * Parrotfish [Rainbow Reef]
 * Ray [Rainbow Reef]
-
 * Stingray [Bountiful Critters]
-
 * Featherback [Fintastic]
 * Freshwater Shark [Fintastic]
-
 * Blobfish [Alex's Mobs]
-
 * Tripodfish [Alex's Caves]
 
 </details>
@@ -138,21 +126,16 @@ Links to all compatible mods are located at the bottom of the page.
 * Coelacanth [Hybrid Aquatic]
 * Slickhead [Hybrid Aquatic]
 * Golden Dorado [Hybrid Aquatic]
-
 * Player [Minecraft]
 * Turtle [Minecraft]
-
 * Sunfish [Bountiful Critters]
-
 * Arapaima [Fintastic]
 * Catfish [Fintastic]
 * Coelacanth [Fintastic]
-
 * Sunfish [Spawn]
 * Tuna [Spawn]
 * Barracuda [Spawn]
 * Sea Cow [Spawn]
-
 * Catfish [Alex's Mobs]
 * Seal [Alex's Mobs]
 
@@ -172,7 +155,6 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Otter Prey</summary>
 
 * Sea Urchin [Hybrid Aquatic]
-
 * All Crustaceans (Entity Tag)
 * Small Creatures (Entity Tag)
 
@@ -187,7 +169,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Crab (Entity Tag)
 * Lobster (Entity Tag)
 * Shrimp (Entity Tag)
-
 * Triops [Alex's Mobs]
 * Daphnia [Fintastic]
 
@@ -210,7 +191,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Spider Crab [Hybrid Aquatic]f
 * Vampire Crab [Hybrid Aquatic]
 * Yeti Crab [Hybrid Aquatic]
-
 * Crab [Rainbow Reef]
 * Arrow Crab [Rainbow Reef]
 
@@ -221,7 +201,6 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Crayfish [Hybrid Aquatic]
 * Lobster [Hybrid Aquatic]
-
 * Lobster [Alex's Mobs]
 
 </details>
@@ -230,7 +209,6 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shrimp</summary>
 
 * Shrimp [Hybrid Aquatic]
-
 * Fairy Shrimp [Fintastic]
 * Mantis Shrimp [Alex's Mobs]
 
@@ -252,7 +230,6 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Octopus (Entity Tag)
 * Squid (Entity Tag)
-
 * Vampire Squid [Hybrid Aquatic]
 * Nautilus [Hybrid Aquatic]
 
@@ -264,7 +241,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Octopus [Hybrid Aquatic]
 * Umbrella Octopus [Hybrid Aquatic]
 * Vampire Squid [Hybrid Aquatic]
-
 * Octopus [Spawn]
 * Mimic Octopus [Alex's Mobs]
 
@@ -278,10 +254,8 @@ Links to all compatible mods are located at the bottom of the page.
 * Firefly Squid [Hybrid Aquatic]
 * Colossal Squid [Hybrid Aquatic]
 * Giant Squid [Hybrid Aquatic]
-
 * Squid [Minecraft]
 * Glow Squid [Minecraft]
-
 * Giant Squid [Alex's Mobs]
 
 </details>
@@ -299,7 +273,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Tropical River Fish (Entity Tag)
 * Swamp Fish (Entity Tag)
 * Mangrove Fish (Entity Tag)
-
 * Flounder [Bountiful Critters]
 * Herring [Spawn]
 * Devils Hole Pupfish [Alex's Mobs]
@@ -330,15 +303,10 @@ Links to all compatible mods are located at the bottom of the page.
 * [Triggerfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Triggerfish)
 * Trevally [Hybrid Aquatic]
 * Wrasse [Hybrid Aquatic]
-
 * Tropical Fish [Minecraft]
-
 * Flying Fish [Alex's Mobs]
-
 * Angelfish [Bountiful Critters]
-
 * Seahorse [Spawn]
-
 * Angelfish [Rainbow Reef]
 * Basslet [Rainbow Reef]
 * Boxfish [Rainbow Reef]
@@ -353,7 +321,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Ray [Rainbow Reef]
 * Seahorse [Rainbow Reef]
 * Tang [Rainbow Reef]
-
 * Tiger Scatfish [Wonderous Sea]
 * Threadfin Lookdown [Wonderous Sea]
 * Teira Spadefish [Wonderous Sea]
@@ -370,7 +337,6 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Stingray [Hybrid Aquatic]
 * [Manta Ray [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Manta-Ray)
-
 * Stingray [Bountiful Critters]
 * Ray [Rainbow Reef]
 
@@ -394,17 +360,12 @@ Links to all compatible mods are located at the bottom of the page.
 * Sea Angel [Hybrid Aquatic]
 * Snailfish [Hybrid Aquatic]
 * Viperfish [Hybrid Aquatic]
-
 * Angler Fish [Spawn]
-
 * Coelacanth [Fintastic]
-
 * Blobfish [Alex's Mobs]
-
 * Tripodfish [Alex's Caves]
 * Lanternfish [Alex's Caves]
 * Gossamer Worm [Alex's Caves]
-
 * Barreleye [Bountiful Critters]
 
 </details>
@@ -416,14 +377,11 @@ Links to all compatible mods are located at the bottom of the page.
 * Shiner [Hybrid Aquatic]
 * Sunfish [Hybrid Aquatic]
 * Trout [Hybrid Aquatic]
-
 * Cod [Minecraft]
 * Salmon [Minecraft]
-
 * Catfish [Fintastic]
 * Minnow [Fintastic]
 * Freshwater Shark [Fintastic]
-
 * Catfish [Alex's Mobs]
 
 </details>
@@ -442,14 +400,12 @@ Links to all compatible mods are located at the bottom of the page.
 * Pleco [Hybrid Aquatic]
 * Tetra [Hybrid Aquatic]
 * Tiger Barb [Hybrid Aquatic]
-
 * Catfish [Fintastic]
 * Minnow [Fintastic]
 * Freshwater Shark [Fintastic]
 * Arapaima [Fintastic]
 * Pleco [Fintastic]
 * Guppy [Fintastic]
-
 * Neon Tetra [Bountiful Critters]
 
 </details>
@@ -460,13 +416,11 @@ Links to all compatible mods are located at the bottom of the page.
 * Tiger Barb [Hybrid Aquatic]
 * Pleco [Hybrid Aquatic]
 * Betta [Hybrid Aquatic]
-
 * Featherback [Fintastic]
 * Catfish [Fintastic]
 * Minnow [Fintastic]
 * Pleco [Fintastic]
 * Guppy [Fintastic]
-
 * Catfish [Alex's Mobs]
 
 </details>
@@ -483,16 +437,13 @@ Links to all compatible mods are located at the bottom of the page.
 * Oscar [Hybrid Aquatic]
 * Danio [Hybrid Aquatic]
 * Betta [Hybrid Aquatic]
-
 * Featherback [Fintastic]
 * Catfish [Fintastic]
 * Minnow [Fintastic]
 * Pleco [Fintastic]
 * Guppy [Fintastic]
-
 * Catfish [Alex's Mobs]
 * Mudskipper [Alex's Mobs]
-
 * Tiger Scatfish [Wonderous Sea]
 * Threadfin Lookdown [Wonderous Sea]
 * Teira Spadefish [Wonderous Sea]
@@ -521,7 +472,6 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Lantern Shark [Hybrid Aquatic]
 * Hound Shark [Hybrid Aquatic]
-
 * Small Shark [Rainbow Reef]
 
 </details>
@@ -534,7 +484,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Thresher Shark [Hybrid Aquatic]
 * Sixgill Shark [Hybrid Aquatic]
 * Sleeper Shark [Hybrid Aquatic]
-
 * Frilled Shark [Alex's Mobs]
 * Hammerhead Shark [Alex's Mobs]
 
@@ -561,9 +510,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Seal (Entity Tag)
 * Dolphin (Entity Tag)
 * Whale (Entity Tag)
-
 * Otter [Hybrid Aquatic]
-
 * Sea Otter [Wonderous Sea]
 
 </details>
@@ -573,7 +520,6 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Dugong [Hybrid Aquatic]
 * Manatee [Hybrid Aquatic]
-
 * Sea Cow [Spawn]
 
 </details>
@@ -590,9 +536,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Dolphin [Minecraft]
 * Orca [Hybrid Aquatic]
-
 * Orca [Alex's Mobs]
-
 * Bottlenose Dolphin [Wonderous Sea]
 * Burmeister Porpoise [Wonderous Sea]
 * Chilean Dolphin [Wonderous Sea]
@@ -625,9 +569,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Whale</summary>
 
 * Cachalot Whale [Alex's Mobs]
-
 * Humpback Whale [Bountiful Critters]
-
 * Beluga Whale [Wonderous Sea]
 * Bottlenose Whale [Wonderous Sea]
 * Minke Whale [Wonderous Sea]
@@ -647,7 +589,6 @@ Links to all compatible mods are located at the bottom of the page.
 ### Universal tag containing all turtles
 
 * Turtle [Minecraft]
-
 * Terrapin [Alex's Mobs]
 * Alligator Snapping Turtle [Alex's Mobs]
 
@@ -674,7 +615,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Starfish [Hybrid Aquatic]
 * Scalyfoot Snail [Hybrid Aquatic]
 * Sea Angel [Hybrid Aquatic]
-
 * Clam [Spawn]
 * Marine Flatworm [Wonderous Sea]
 * Blue Glaucus [Wonderous Sea]
@@ -699,7 +639,6 @@ Links to all compatible mods are located at the bottom of the page.
 * Nomura Jellyfish [Hybrid Aquatic]
 * Sea Nettle [Hybrid Aquatic]
 * Box Jellyfish [Hybrid Aquatic]
-
 * Jellyfish [Rainbow Reef]
 * Comb Jelly [Alex's Mobs]
 

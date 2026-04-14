@@ -653,6 +653,8 @@ Links to all compatible mods are located at the bottom of the page.
 ## Item Tags:
 
 ## Biome Tags:
+<details>
+<summary>Reveal</summary>
 
 ### Frozen Ocean Tags
 
@@ -865,6 +867,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Gravelly River [River Redux]
 * Cold River [Regions Unexplored]
 
+</details>
 </details>
 
 ## Compatible Mod Links:

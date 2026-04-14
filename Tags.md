@@ -654,5 +654,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 * [Rainbow Reef](https://www.curseforge.com/minecraft/mc-mods/rainbow-reef)
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+* [Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves)
 * [Spawn](https://www.curseforge.com/minecraft/mc-mods/spawn-mod)
 * [Wonderous Sea](https://www.curseforge.com/minecraft/mc-mods/wonderous-sea-endlessocean)
+* [Bountiful Critters](https://www.curseforge.com/minecraft/mc-mods/bountiful-critters)

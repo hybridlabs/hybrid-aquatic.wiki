@@ -180,6 +180,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>All Crustaceans</summary>
 
+### Universal tag containing all crustaceans
+
 * Crab (Entity Tag)
 * Lobster (Entity Tag)
 * Shrimp (Entity Tag)
@@ -191,6 +193,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 <details>
 <summary>Crab</summary>
+
+### All crab entities
 
 * Coconut Crab [Hybrid Aquatic]
 * Decorator Crab [Hybrid Aquatic]
@@ -242,6 +246,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>All Cephalopods</summary>
 
+### Universal tag containing all cephalopods
+
 * Octopus (Entity Tag)
 * Squid (Entity Tag)
 
@@ -281,6 +287,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 ### Fish Entity Tags
 <details>
 <summary>All Fish</summary>
+
+### Universal tag containing all fish
 
 * Ray (Entity Tag)
 * Reef Fish (Entity Tag)
@@ -498,6 +506,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>All Sharks</summary>
 
+### Universal tag containing all sharks
+
 * Small Shark (Entity Tag)
 * Medium Shark (Entity Tag)
 * Large Shark (Entity Tag)
@@ -542,6 +552,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 ### Mammal Entity Tags
 <details>
 <summary>All Mammals</summary>
+
+### Universal tag containing all mammals
 
 * Sirenian (Entity Tag)
 * Seal (Entity Tag)
@@ -630,6 +642,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>Turtle</summary>
 
+### Universal tag containing all turtles
+
 * Turtle [Minecraft]
 
 * Terrapin [Alex's Mobs]
@@ -640,6 +654,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 <details>
 <summary>All Amphibians</summary>
 
+### Universal tag containing all amphibians
+
 * Axolotl [Minecraft]
 * Frog [Minecraft]
 
@@ -647,6 +663,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 <details>
 <summary>All Critters</summary>
+
+### Universal tag containing all critters
 
 * Sea Slug [Hybrid Aquatic]
 * Sea Cucumber [Hybrid Aquatic]
@@ -663,6 +681,8 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 
 <details>
 <summary>All Jellyfish</summary>
+
+### Universal tag containing all jellyfish
 
 * Crown Jellyfish [Hybrid Aquatic]
 * Barrel Jellyfish [Hybrid Aquatic]

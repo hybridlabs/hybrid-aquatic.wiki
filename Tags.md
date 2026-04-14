@@ -23,7 +23,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Small Creatures</summary>
 
-* Clownfish [Hybrid Aquatic]
+* [Clownfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Clownfish)
 * Garden Eel [Hybrid Aquatic]
 * Pleco [Hybrid Aquatic]
 * Shiner [Hybrid Aquatic]
@@ -50,7 +50,7 @@ Links to all compatible mods are located at the bottom of the page.
 * African Butterflyfish [Hybrid Aquatic]
 * Flying Fish [Hybrid Aquatic]
 * Squirrelfish [Hybrid Aquatic]
-* Stonefish [Hybrid Aquatic]
+* [Stonefish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Stonefish)
 * Pupfish [Hybrid Aquatic]
 
 * Salmon [Minecraft]
@@ -97,13 +97,13 @@ Links to all compatible mods are located at the bottom of the page.
 * Ratfish [Hybrid Aquatic]
 * Tripod Fish [Hybrid Aquatic]
 * Stingray [Hybrid Aquatic]
-* Triggerfish [Hybrid Aquatic]
+* [Triggerfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Triggerfish)
 * Trevally [Hybrid Aquatic]
 * Needlefish [Hybrid Aquatic]
 * Trout [Hybrid Aquatic]
 * Rockfish [Hybrid Aquatic]
 * Sea Bass [Hybrid Aquatic]
-* Lionfish [Hybrid Aquatic]
+* [Lionfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Lionfish)
 * Parrotfish [Hybrid Aquatic]
 * Wrasse [Hybrid Aquatic]
 * Moray Eel [Hybrid Aquatic]
@@ -129,11 +129,11 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Large Creatures</summary>
 
-* Ocean Sunfish [Hybrid Aquatic]
-* Oarfish [Hybrid Aquatic]
-* Opah [Hybrid Aquatic]
-* Tuna [Hybrid Aquatic]
-* Mahi [Hybrid Aquatic]
+* [Ocean Sunfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Ocean-Sunfish)
+* [Oarfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Oarfish)
+* [Opah [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Opah)
+* [Tuna [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tuna)
+* [Mahi [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Mahi-Mahi)
 * Barracuda [Hybrid Aquatic]
 * Coelacanth [Hybrid Aquatic]
 * Slickhead [Hybrid Aquatic]
@@ -161,8 +161,8 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Toxic Animals</summary>
 
-* Stonefish [Hybrid Aquatic]
-* Lionfish [Hybrid Aquatic]
+* [Stonefish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Stonefish)
+* [Lionfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Lionfish)
 * [Blowfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Blowfish)
 * Pufferfish [Minecraft]
 
@@ -315,19 +315,19 @@ Links to all compatible mods are located at the bottom of the page.
 
 * [Blowfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Blowfish)
 * Boxfish [Hybrid Aquatic]
-* Clownfish [Hybrid Aquatic]
+* [Clownfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Clownfish)
 * Garden Eel [Hybrid Aquatic]
 * Damselfish [Hybrid Aquatic]
 * Flying Fish [Hybrid Aquatic]
-* Lionfish [Hybrid Aquatic]
+* [Lionfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Lionfish)
 * Moray Eel [Hybrid Aquatic]
 * Needlefish [Hybrid Aquatic]
 * Parrotfish [Hybrid Aquatic]
 * Seahorse [Hybrid Aquatic]
 * Squirrelfish [Hybrid Aquatic]
-* Stonefish [Hybrid Aquatic]
+* [Stonefish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Stonefish)
 * [Surgeonfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Surgeonfish)
-* Triggerfish [Hybrid Aquatic]
+* [Triggerfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Triggerfish)
 * Trevally [Hybrid Aquatic]
 * Wrasse [Hybrid Aquatic]
 
@@ -369,7 +369,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Ray</summary>
 
 * Stingray [Hybrid Aquatic]
-* Manta Ray [Hybrid Aquatic]
+* [Manta Ray [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Manta-Ray)
 
 * Stingray [Bountiful Critters]
 * Ray [Rainbow Reef]
@@ -438,7 +438,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Golden Dorado [Hybrid Aquatic]
 * Gourami [Hybrid Aquatic]
 * Oscar [Hybrid Aquatic]
-* Piranha [Hybrid Aquatic]
+* [Piranha [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Piranha)
 * Pleco [Hybrid Aquatic]
 * Tetra [Hybrid Aquatic]
 * Tiger Barb [Hybrid Aquatic]
@@ -543,9 +543,9 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Large Shark</summary>
 
-* Basking Shark [Hybrid Aquatic]
+* [Basking Shark [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Basking-Shark)
 * Bull Shark [Hybrid Aquatic]
-* Great White Shark [Hybrid Aquatic]
+* [Great White Shark [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Great-White-Shark)
 * Sand Tiger Shark [Hybrid Aquatic]
 * Whale Shark [Hybrid Aquatic]
 
@@ -668,7 +668,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all critters
 
-* Sea Slug [Hybrid Aquatic]
+* [Sea Slug [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sea-Slug)
 * Sea Cucumber [Hybrid Aquatic]
 * Sea Urchin [Hybrid Aquatic]
 * Starfish [Hybrid Aquatic]
@@ -686,7 +686,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all jellyfish
 
-* Crown Jellyfish [Hybrid Aquatic]
+* [Crown Jellyfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Atolla-Jellyfish)
 * Barrel Jellyfish [Hybrid Aquatic]
 * Blue Jellyfish [Hybrid Aquatic]
 * Big Red Jellyfish [Hybrid Aquatic]

@@ -1,6 +1,6 @@
 This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more. These tags also include mobs, items, and biomes from other mods.
 
-## Entity Tags:
+## Entity Tags
 
 <details>
 <summary>Bait Fish</summary>
@@ -515,6 +515,7 @@ This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. 
 * Jellyfish [Rainbow Reef]
 * Comb Jelly [Alex's Mobs]
 
+</details>
 </details>
 </details>
 

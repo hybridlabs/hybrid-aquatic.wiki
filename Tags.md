@@ -841,20 +841,29 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Rivers</summary>
 
 * River [Minecraft]
-* Jungle River [Wythers Expanded Ecosphere]
-* Tropical Forest River [Wythers Expanded Ecosphere]
-* Warm River [Terralith]
+* Muddy River [Minecraft]
+* Sandy River [River Redux]
+* Carved River [River Redux]
 
 </details>
 
 <details>
-<summary>Rocky Beaches</summary>
+<summary>Tropical Rivers</summary>
 
-* Stony Shore [Minecraft]
-* Basalt Beach [Hybrid Aquatic]
-* Gravel Beach [Biomes O' Plenty]
-* Dacite Shore [Biomes We've Gone]
-* Basalt Barrera [Biomes We've Gone]
+* Jungle River [Wythers Expanded Ecosphere]
+* Tropical Forest River [Wythers Expanded Ecosphere]
+* Warm River [Terralith]
+* Tropical River [Regions Unexplored]
+* Tropical River [River Redux]
+
+</details>
+
+<details>
+<summary>Cold Rivers</summary>
+
+* Frozen River [Minecraft]
+* Gravelly River [River Redux]
+* Cold River [Regions Unexplored]
 
 </details>
 

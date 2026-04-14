@@ -163,7 +163,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Crustacean Entity Tags
+## Crustacean Entity Tags
 <details>
 <summary>All Crustaceans</summary>
 
@@ -225,7 +225,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Cephalopod Entity Tags
+## Cephalopod Entity Tags
 <details>
 <summary>All Cephalopods</summary>
 
@@ -263,7 +263,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Fish Entity Tags
+## Fish Entity Tags
 <details>
 <summary>All Fish</summary>
 
@@ -458,7 +458,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Shark Entity Tags
+## Shark Entity Tags
 <details>
 <summary>All Sharks</summary>
 
@@ -503,7 +503,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Mammal Entity Tags
+## Mammal Entity Tags
 <details>
 <summary>All Mammals</summary>
 
@@ -600,7 +600,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>All Amphibians</summary>
 
-### Universal tag containing all amphibians
+## Universal tag containing all amphibians
 
 * Axolotl [Minecraft]
 * Frog [Minecraft]
@@ -610,7 +610,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>All Critters</summary>
 
-### Universal tag containing all critters
+## Universal tag containing all critters
 
 * [Sea Slug [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sea-Slug)
 * Sea Cucumber [Hybrid Aquatic]

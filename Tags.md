@@ -1,5 +1,6 @@
-This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more. These tags also include mobs, items, and biomes from other mods.
+This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more.
 
+These tags may also include mobs, items, and biomes from other mods.
 Links to all compatible mods are located at the bottom of the page.
 
 # Entity Tags
@@ -652,6 +653,210 @@ Links to all compatible mods are located at the bottom of the page.
 ## Item Tags:
 
 ## Biome Tags:
+
+### Frozen Ocean Tags
+
+<details>
+<summary>Frozen Oceans</summary>
+
+* Frozen Ocean [Minecraft]
+* Deep Frozen Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Shallow Frozen Oceans</summary>
+
+* Frozen Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Deep Frozen Oceans</summary>
+
+* Deep Frozen Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Frozen Trench</summary>
+
+* Frozen Trench [Hybrid Aquatic]
+
+</details>
+
+### Cold Ocean Tags
+
+<details>
+<summary>Cold Oceans</summary>
+
+* Cold Ocean [Minecraft]
+* Deep Cold Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Shallow Cold Oceans</summary>
+
+* Cold Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Deep Cold Oceans</summary>
+
+* Deep Cold Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Cold Trench</summary>
+
+* Cold Trench [Hybrid Aquatic]
+
+</details>
+
+### Temperate Ocean Tags
+
+<details>
+<summary>Temperate Oceans</summary>
+
+* Ocean [Minecraft]
+* Deep Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Shallow Temperate Oceans</summary>
+
+* Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Deep Temperate Oceans</summary>
+
+* Deep Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Temperate Trench</summary>
+
+* Trench [Hybrid Aquatic]
+
+</details>
+
+### Lukewarm Ocean Tags
+
+<details>
+<summary>Lukewarm Oceans</summary>
+
+* Lukewarm Ocean [Minecraft]
+* Deep Lukewarm Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Shallow Lukewarm Oceans</summary>
+
+* Lukewarm Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Deep Lukewarm Oceans</summary>
+
+* Deep Lukewarm Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Lukewarm Trench</summary>
+
+* Lukewarm Trench [Hybrid Aquatic]
+
+</details>
+
+### Lukewarm Ocean Tags
+
+<details>
+<summary>Lukewarm Oceans</summary>
+
+* Lukewarm Ocean [Minecraft]
+* Deep Lukewarm Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Shallow Warm Oceans</summary>
+
+* Warm Ocean [Minecraft]
+
+</details>
+
+<details>
+<summary>Deep Warm Oceans</summary>
+
+* Deep Warm Ocean [Hybrid Aquatic]
+* Deep Warm Ocean [Spawn]
+
+</details>
+
+<details>
+<summary>Warm Trench</summary>
+
+* Warm Trench [Hybrid Aquatic]
+
+</details>
+
+### Beach Biome Tags
+
+<details>
+<summary>Sandy Beaches</summary>
+
+* Beach [Minecraft]
+* Tropical Beach [Wythers Expanded Ecosphere]
+* Dune Beach [Biomes O' Plenty]
+* Rainbow Beach [Biomes We've Gone]
+* Volcanic Island Beach [Terrestria]
+* Lagoon [Mystic's Biomes]
+
+</details>
+
+<details>
+<summary>Rocky Beaches</summary>
+
+* Stony Shore [Minecraft]
+* Basalt Beach [Hybrid Aquatic]
+* Gravel Beach [Biomes O' Plenty]
+* Dacite Shore [Biomes We've Gone]
+* Basalt Barrera [Biomes We've Gone]
+
+</details>
+
+### River Biome Tags
+
+<details>
+<summary>Rivers</summary>
+
+* River [Minecraft]
+* Jungle River [Wythers Expanded Ecosphere]
+* Tropical Forest River [Wythers Expanded Ecosphere]
+* Warm River [Terralith]
+
+</details>
+
+<details>
+<summary>Rocky Beaches</summary>
+
+* Stony Shore [Minecraft]
+* Basalt Beach [Hybrid Aquatic]
+* Gravel Beach [Biomes O' Plenty]
+* Dacite Shore [Biomes We've Gone]
+* Basalt Barrera [Biomes We've Gone]
+
+</details>
 
 ## Compatible Mod Links:
 

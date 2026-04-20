@@ -664,6 +664,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Frozen Ocean [Minecraft]
 * Deep Frozen Ocean [Minecraft]
+* Arctic Shallow Ocean [Still Life]
+* Arctic Deep Ocean [Still Life]
 
 </details>
 
@@ -671,6 +673,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shallow Frozen Oceans</summary>
 
 * Frozen Ocean [Minecraft]
+* Arctic Shallow Ocean [Still Life]
 
 </details>
 
@@ -678,6 +681,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Deep Frozen Oceans</summary>
 
 * Deep Frozen Ocean [Minecraft]
+* Arctic Deep Ocean [Still Life]
 
 </details>
 
@@ -695,6 +699,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Cold Ocean [Minecraft]
 * Deep Cold Ocean [Minecraft]
+* Cold Shallow Ocean [Still Life]
+* Cold Deep Ocean [Still Life]
 
 </details>
 
@@ -702,6 +708,8 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shallow Cold Oceans</summary>
 
 * Cold Ocean [Minecraft]
+* Cold Shallow Ocean [Still Life]
+* Cold Deep Ocean [Still Life]
 
 </details>
 
@@ -709,6 +717,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Deep Cold Oceans</summary>
 
 * Deep Cold Ocean [Minecraft]
+* Cold Deep Ocean [Still Life]
 
 </details>
 
@@ -726,6 +735,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Ocean [Minecraft]
 * Deep Ocean [Minecraft]
+* Temperate Shallow Ocean [Still Life]
+* Temperate Deep Ocean [Still Life]
 
 </details>
 
@@ -733,6 +744,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shallow Temperate Oceans</summary>
 
 * Ocean [Minecraft]
+* Temperate Shallow Ocean [Still Life]
 
 </details>
 
@@ -740,6 +752,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Deep Temperate Oceans</summary>
 
 * Deep Ocean [Minecraft]
+* Temperate Deep Ocean [Still Life]
 
 </details>
 
@@ -757,6 +770,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Lukewarm Ocean [Minecraft]
 * Deep Lukewarm Ocean [Minecraft]
+* Subtropical Shallow Ocean [Still Life]
+* Subtropical Deep Ocean [Still Life]
 
 </details>
 
@@ -764,6 +779,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shallow Lukewarm Oceans</summary>
 
 * Lukewarm Ocean [Minecraft]
+* Subtropical Shallow Ocean [Still Life]
 
 </details>
 
@@ -771,6 +787,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Deep Lukewarm Oceans</summary>
 
 * Deep Lukewarm Ocean [Minecraft]
+* Subtropical Deep Ocean [Still Life]
 
 </details>
 
@@ -781,13 +798,15 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Lukewarm Ocean Tags
+### Warm Ocean Tags
 
 <details>
-<summary>Lukewarm Oceans</summary>
+<summary>Warm Oceans</summary>
 
 * Lukewarm Ocean [Minecraft]
 * Deep Lukewarm Ocean [Minecraft]
+* Tropical Shallow Ocean [Still Life]
+* Tropical Deep Ocean [Still Life]
 
 </details>
 
@@ -795,6 +814,7 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Shallow Warm Oceans</summary>
 
 * Warm Ocean [Minecraft]
+* Tropical Shallow Ocean [Still Life]
 
 </details>
 
@@ -803,6 +823,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Deep Warm Ocean [Hybrid Aquatic]
 * Deep Warm Ocean [Spawn]
+* Tropical Deep Ocean [Still Life]
 
 </details>
 
@@ -824,6 +845,9 @@ Links to all compatible mods are located at the bottom of the page.
 * Rainbow Beach [Biomes We've Gone]
 * Volcanic Island Beach [Terrestria]
 * Lagoon [Mystic's Biomes]
+* Temperate Beach [Still Life]
+* Mediterranean Beach [Still Life]
+* Arid Beach [Still Life]
 
 </details>
 
@@ -835,6 +859,9 @@ Links to all compatible mods are located at the bottom of the page.
 * Gravel Beach [Biomes O' Plenty]
 * Dacite Shore [Biomes We've Gone]
 * Basalt Barrera [Biomes We've Gone]
+* Taiga Beach [Still Life]
+* Tundra Beach [Still Life]
+* Arctic Beach [Still Life]
 
 </details>
 
@@ -847,6 +874,9 @@ Links to all compatible mods are located at the bottom of the page.
 * Muddy River [Minecraft]
 * Sandy River [River Redux]
 * Carved River [River Redux]
+* Temperate River [Still Life]
+* Warm Temperate River [Still Life]
+* Mediterranean River [Still Life]
 
 </details>
 
@@ -858,6 +888,8 @@ Links to all compatible mods are located at the bottom of the page.
 * Warm River [Terralith]
 * Tropical River [Regions Unexplored]
 * Tropical River [River Redux]
+* Steppe River [Still Life]
+* Tropical Rainforest River [Still Life]
 
 </details>
 
@@ -867,6 +899,30 @@ Links to all compatible mods are located at the bottom of the page.
 * Frozen River [Minecraft]
 * Gravelly River [River Redux]
 * Cold River [Regions Unexplored]
+* Arctic River [Still Life]
+* Tundra River [Still Life]
+* Boreal River [Still Life]
+
+</details>
+
+<details>
+<summary>Jungle</summary>
+
+* #IS_JUNGLE [Minecraft]
+* Eucalyptus Forest [Regions Unexplored]
+* Rainforest [Regions Unexplored]
+* Sparse Rainforest [Regions Unexplored]
+* Flooded Jungle [Wythers Expanded Ecosphere]
+* Rainforest [Biomes O' Plenty]
+* Rocky Rainforest [Biomes O' Plenty]
+* Crag Gardens [Biomes We've Gone]
+* Jacaranda Jungle [Biomes We've Gone]
+* Fragment Jungle [Biomes We've Gone]
+* Tropical Rainforest [Biomes We've Gone]
+* Hemlock Rainforest [Terrestria]
+* Hemlock Clearing [Terrestria]
+* Rainbow Rainforest [Terrestria]
+* Rainbow Rainforest Lake [Terrestria]
 
 </details>
 </details>

@@ -633,6 +633,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Barrel Jellyfish [Hybrid Aquatic]
 * Blue Jellyfish [Hybrid Aquatic]
 * Big Red Jellyfish [Hybrid Aquatic]
+* Comb Jelly [Hybrid Aquatic]
 * Cepheidae Jellyfish [Hybrid Aquatic]
 * Cosmic Jellyfish [Hybrid Aquatic]
 * Firework Jellyfish [Hybrid Aquatic]

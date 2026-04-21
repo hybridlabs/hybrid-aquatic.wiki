@@ -657,7 +657,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Reveal</summary>
 
-### Frozen Ocean Tags
+### Frozen Ocean Biome Tags
 
 <details>
 <summary>Frozen Oceans</summary>
@@ -692,7 +692,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Cold Ocean Tags
+### Cold Ocean Biome Tags
 
 <details>
 <summary>Cold Oceans</summary>
@@ -728,7 +728,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Temperate Ocean Tags
+### Temperate Ocean Biome Tags
 
 <details>
 <summary>Temperate Oceans</summary>
@@ -763,7 +763,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Lukewarm Ocean Tags
+### Lukewarm Ocean Biome Tags
 
 <details>
 <summary>Lukewarm Oceans</summary>
@@ -831,6 +831,66 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Warm Trench</summary>
 
 * Warm Trench [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Coral Reef</summary>
+
+* Coral Reef [Hybrid Aquatic]
+* Rocky Reef [Regions Unexplored]
+* Lush Stacks [Biomes We've Gone]
+
+</details>
+
+<details>
+<summary>Seagrass Bed</summary>
+
+* Seagrass Bed [Hybrid Aquatic]
+* Seagrass Meadow [Spawn]
+
+</details>
+
+<details>
+<summary>Red Meadow</summary>
+
+* Red Meadow [Hybrid Aquatic]
+
+</details>
+
+### Misc. Deep Sea Biome Tags
+
+<details>
+<summary>All Trenches</summary>
+
+* Frozen Trench [Hybrid Aquatic]
+* Cold Trench [Hybrid Aquatic]
+* Trench [Hybrid Aquatic]
+* Lukewarm Trench [Hybrid Aquatic]
+* Warm Trench [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Deep Reef</summary>
+
+* Deep Coral Reef [Hybrid Aquatic]
+* Tropical Deep Coral Reef [Hybrid Aquatic]
+* Deep Warm Ocean [Spawn]
+
+</details>
+
+<details>
+<summary>Has Thermal Vents</summary>
+
+* Sulfuric Caves [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Sulfuric Cave</summary>
+
+* Sulfuric Caves [Hybrid Aquatic]
 
 </details>
 

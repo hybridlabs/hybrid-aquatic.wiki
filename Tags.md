@@ -158,8 +158,8 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Otter Prey</summary>
 
 * Sea Urchin [Hybrid Aquatic]
-* All Crustaceans (Entity Tag)
-* Small Creatures (Entity Tag)
+* #all_crustaceans [Hybrid Aquatic]
+* #small_creatures [Hybrid Aquatic]
 
 </details>
 
@@ -169,9 +169,9 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all crustaceans
 
-* Crab (Entity Tag)
-* Lobster (Entity Tag)
-* Shrimp (Entity Tag)
+* #crab [Hybrid Aquatic]
+* #lobster [Hybrid Aquatic]
+* #shrimp [Hybrid Aquatic]
 * Triops [Alex's Mobs]
 * Daphnia [Fintastic]
 
@@ -231,8 +231,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all cephalopods
 
-* Octopus (Entity Tag)
-* Squid (Entity Tag)
+* #octopus [Hybrid Aquatic]
+* #squid [Hybrid Aquatic]
 * Vampire Squid [Hybrid Aquatic]
 * Nautilus [Hybrid Aquatic]
 
@@ -269,13 +269,13 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all fish
 
-* Ray (Entity Tag)
-* Reef Fish (Entity Tag)
-* Deep Fish (Entity Tag)
-* River Fish (Entity Tag)
-* Tropical River Fish (Entity Tag)
-* Swamp Fish (Entity Tag)
-* Mangrove Fish (Entity Tag)
+* #ray[Hybrid Aquatic]
+* #reef_fish [Hybrid Aquatic]
+* #deep_fish [Hybrid Aquatic]
+* #river_fish [Hybrid Aquatic]
+* #tropical_river_fish [Hybrid Aquatic]
+* #swamp_fish [Hybrid Aquatic]
+* #mangrove_fish [Hybrid Aquatic]
 * Flounder [Bountiful Critters]
 * Herring [Spawn]
 * Devils Hole Pupfish [Alex's Mobs]
@@ -464,9 +464,9 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all sharks
 
-* Small Shark (Entity Tag)
-* Medium Shark (Entity Tag)
-* Large Shark (Entity Tag)
+* #small_shark[Hybrid Aquatic]
+* #medium_shark [Hybrid Aquatic]
+* #large_shark [Hybrid Aquatic]
 
 </details>
 
@@ -509,10 +509,10 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all mammals
 
-* Sirenian (Entity Tag)
-* Seal (Entity Tag)
-* Dolphin (Entity Tag)
-* Whale (Entity Tag)
+* #sirenian [Hybrid Aquatic]
+* #seal [Hybrid Aquatic]
+* #dolphin [Hybrid Aquatic]
+* #whale [Hybrid Aquatic]
 * Otter [Hybrid Aquatic]
 * Sea Otter [Wonderous Sea]
 
@@ -883,6 +883,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Tropical Rivers</summary>
 
+* Tropical River [Hybrid Aquatic]
 * Jungle River [Wythers Expanded Ecosphere]
 * Tropical Forest River [Wythers Expanded Ecosphere]
 * Warm River [Terralith]
@@ -905,6 +906,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
+### Other Biome Tags
+
 <details>
 <summary>Jungle</summary>
 
@@ -923,6 +926,131 @@ Links to all compatible mods are located at the bottom of the page.
 * Hemlock Clearing [Terrestria]
 * Rainbow Rainforest [Terrestria]
 * Rainbow Rainforest Lake [Terrestria]
+
+</details>
+
+<details>
+<summary>Cherry</summary>
+
+* Cherry Grove [Minecraft]
+* Mauve Hills [Regions Unexplored]
+* Magnolia Woodland [Regions Unexplored]
+
+</details>
+
+<details>
+<summary>Caves</summary>
+
+* Lush Caves [Minecraft]
+* Dripstone Caves [Minecraft]
+* Deep Dark [Minecraft]
+* Redstone Caves [Regions Unexplored]
+* Bioshroom Caves [Regions Unexplored]
+* Scorching Caves [Regions Unexplored]
+* Ancient Delta [Regions Unexplored]
+* Prismachasm [Regions Unexplored]
+
+</details>
+
+<details>
+<summary>Swamp</summary>
+
+* Swamp [Minecraft]  
+* Mangrove Swamp [Minecraft]  
+* Bayou [Regions Unexplored]  
+* Waterlily Swamp [Wythers]  
+* Orchid Swamp [Terralith]  
+* Bayou [Biomes O’ Plenty]  
+* Cypress Swamplands [Biomes We’ve Gone]  
+* Bayou [Biomes We’ve Gone]  
+* Cypress Swamp [Terrestria]  
+* Temperate Swamp [Still Life]  
+
+</details>
+
+<details>
+<summary>Marshes</summary>
+
+* Marsh [Regions Unexplored]  
+* Marsh [Biomes O’ Plenty]  
+* Wetland [Biomes O’ Plenty]  
+* Floodplain [Biomes O’ Plenty]  
+* Marsh [Biomes We’ve Gone]  
+* Bog [Still Life]  
+* Temperate Marsh [Still Life]  
+* Fen [Still Life]  
+* Mire [Still Life]  
+* Flooded Grasslands [Still Life]  
+* Mediterranean Marsh [Still Life]  
+
+</details>
+
+<details>
+<summary>Mangroves</summary>
+
+* Mangrove Swamp [Minecraft]  
+* White Mangrove Marshes [Biomes We’ve Gone]  
+* Mangrove Swamp [Biomes We’ve Gone]  
+* Mangrove Marsh [Still Life]  
+
+</details>
+
+### Mod Compatibility Biome Tags
+
+<details>
+<summary>RR Warm Oceans</summary>
+# The tag used by Rainbow Reef for warm oceans
+* Coral Reef [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Moony Biomes</summary>
+# The tag used by Fintastic's Moony
+* Coral Reef [Hybrid Aquatic]
+* Tide Pools [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Pleco Biomes</summary>
+# The tag used by Fintastic's Pleco
+* Tropical River [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Arapaima Biomes</summary>
+# The tag used by Fintastic's Arapaima
+* Tropical River [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Catfish Biomes</summary>
+# The tag used by Fintastic's Catfish
+* Tropical River [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Guppy Biomes</summary>
+# The tag used by Fintastic's Guppy
+* Tropical River [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Minnow Surface Biomes</summary>
+# The tag used by Fintastic's Minnow
+* Tropical River [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>FWShark Biomes</summary>
+# The tag used by Fintastic's Freshwater Sharks
+* Tropical River [Hybrid Aquatic]
 
 </details>
 </details>

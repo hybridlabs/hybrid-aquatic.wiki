@@ -1077,14 +1077,16 @@ Links to all compatible mods are located at the bottom of the page.
 
 <details>
 <summary>RR Warm Oceans</summary>
-# The tag used by Rainbow Reef for warm oceans
+
+## The tag used by Rainbow Reef for warm oceans
 * Coral Reef [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>Moony Biomes</summary>
-# The tag used by Fintastic's Moony
+
+## The tag used by Fintastic's Moony
 * Coral Reef [Hybrid Aquatic]
 * Tide Pools [Hybrid Aquatic]
 
@@ -1092,42 +1094,48 @@ Links to all compatible mods are located at the bottom of the page.
 
 <details>
 <summary>Pleco Biomes</summary>
-# The tag used by Fintastic's Pleco
+
+## The tag used by Fintastic's Pleco
 * Tropical River [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>Arapaima Biomes</summary>
-# The tag used by Fintastic's Arapaima
+
+## The tag used by Fintastic's Arapaima
 * Tropical River [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>Catfish Biomes</summary>
-# The tag used by Fintastic's Catfish
+
+## The tag used by Fintastic's Catfish
 * Tropical River [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>Guppy Biomes</summary>
-# The tag used by Fintastic's Guppy
+
+## The tag used by Fintastic's Guppy
 * Tropical River [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>Minnow Surface Biomes</summary>
-# The tag used by Fintastic's Minnow
+
+## The tag used by Fintastic's Minnow
 * Tropical River [Hybrid Aquatic]
 
 </details>
 
 <details>
 <summary>FWShark Biomes</summary>
-# The tag used by Fintastic's Freshwater Sharks
+
+## The tag used by Fintastic's Freshwater Sharks
 * Tropical River [Hybrid Aquatic]
 
 </details>

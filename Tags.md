@@ -899,6 +899,14 @@ Links to all compatible mods are located at the bottom of the page.
 </details>
 
 <details>
+<summary>Has Whale Fall</summary>
+
+* #IS_DEEP_OCEAN [Minecraft]
+* #ALL_TRENCHES [Hybrid Aquatic]
+
+</details>
+
+<details>
 <summary>Has Thermal Vents</summary>
 
 * Sulfuric Caves [Hybrid Aquatic]

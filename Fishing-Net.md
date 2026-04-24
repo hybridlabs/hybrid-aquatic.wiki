@@ -1,6 +1,5 @@
 <img width="702" height="351" alt="image" src="https://github.com/user-attachments/assets/7c68c614-ac80-4bb7-a3e6-f7a20afb3351" />
 
-***
 ## Usage
 Fishing nets are specialized, infinite-durability tools used to pick up and transport any creature in the ["**CAN_USE_FISHING_NET_ON**"](https://github.com/hybridlabs/hybrid-aquatic/wiki/Tags#contains-all-creatures-that-can-be-picked-up-with-a-fishing-net) entity tag. This includes all fish, sharks, crustaceans, jellyfish, and more.
 

@@ -586,6 +586,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
+## Misc. Entity Tags
 <details>
 <summary>Turtle</summary>
 
@@ -645,6 +646,23 @@ Links to all compatible mods are located at the bottom of the page.
 * Box Jellyfish [Hybrid Aquatic]
 * Jellyfish [Rainbow Reef]
 * Comb Jelly [Alex's Mobs]
+
+</details>
+
+<details>
+<summary>Can Use Fishing Net On</summary>
+
+### Contains all creatures that can be picked up with a [Fishing Net](https://github.com/hybridlabs/hybrid-aquatic/wiki/Fishing-Net)
+
+* #ALL_FISH [Hybrid Aquatic]
+* #ALL_SHARKS [Hybrid Aquatic]
+* #ALL_CRUSTACEANS [Hybrid Aquatic]
+* #ALL_CEPHALOPODS [Hybrid Aquatic]
+* #ALL_MAMMALS [Hybrid Aquatic]
+* #ALL_AMPHIBIANS [Hybrid Aquatic]
+* #ALL_JELLYFISH [Hybrid Aquatic]
+* #ALL_CRITTERS [Hybrid Aquatic]
+* #TURTLES [Hybrid Aquatic]
 
 </details>
 </details>

@@ -158,8 +158,8 @@ Links to all compatible mods are located at the bottom of the page.
 <summary>Otter Prey</summary>
 
 * Sea Urchin [Hybrid Aquatic]
-* #all_crustaceans [Hybrid Aquatic]
-* #small_creatures [Hybrid Aquatic]
+* #ALL_CRUSTACEANS [Hybrid Aquatic]
+* #SMALL_CREATURES [Hybrid Aquatic]
 
 </details>
 
@@ -169,9 +169,9 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all crustaceans
 
-* #crab [Hybrid Aquatic]
-* #lobster [Hybrid Aquatic]
-* #shrimp [Hybrid Aquatic]
+* #CRAB [Hybrid Aquatic]
+* #LOBSTER [Hybrid Aquatic]
+* #SHRIMP [Hybrid Aquatic]
 * Triops [Alex's Mobs]
 * Daphnia [Fintastic]
 
@@ -231,8 +231,8 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all cephalopods
 
-* #octopus [Hybrid Aquatic]
-* #squid [Hybrid Aquatic]
+* #OCTOPUS [Hybrid Aquatic]
+* #SQUID [Hybrid Aquatic]
 * Vampire Squid [Hybrid Aquatic]
 * Nautilus [Hybrid Aquatic]
 
@@ -269,13 +269,13 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all fish
 
-* #ray[Hybrid Aquatic]
-* #reef_fish [Hybrid Aquatic]
-* #deep_fish [Hybrid Aquatic]
-* #river_fish [Hybrid Aquatic]
-* #tropical_river_fish [Hybrid Aquatic]
-* #swamp_fish [Hybrid Aquatic]
-* #mangrove_fish [Hybrid Aquatic]
+* #RAY [Hybrid Aquatic]
+* #REEF_FISH [Hybrid Aquatic]
+* #DEEP_FISH [Hybrid Aquatic]
+* #RIVER_FISH [Hybrid Aquatic]
+* #TROPICAL_RIVER_FISH [Hybrid Aquatic]
+* #SWAMP_FISH [Hybrid Aquatic]
+* #MANGROVE_FISH [Hybrid Aquatic]
 * Flounder [Bountiful Critters]
 * Herring [Spawn]
 * Devils Hole Pupfish [Alex's Mobs]
@@ -464,9 +464,9 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all sharks
 
-* #small_shark[Hybrid Aquatic]
-* #medium_shark [Hybrid Aquatic]
-* #large_shark [Hybrid Aquatic]
+* #SMALL_SHARK [Hybrid Aquatic]
+* #MEDIUM_SHARK[Hybrid Aquatic]
+* #LARGE_SHARK [Hybrid Aquatic]
 
 </details>
 
@@ -509,10 +509,10 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Universal tag containing all mammals
 
-* #sirenian [Hybrid Aquatic]
-* #seal [Hybrid Aquatic]
-* #dolphin [Hybrid Aquatic]
-* #whale [Hybrid Aquatic]
+* #SIRENAIN [Hybrid Aquatic]
+* #SEAL [Hybrid Aquatic]
+* #DOLPHIN [Hybrid Aquatic]
+* #WHALE [Hybrid Aquatic]
 * Otter [Hybrid Aquatic]
 * Sea Otter [Wonderous Sea]
 
@@ -601,7 +601,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>All Amphibians</summary>
 
-## Universal tag containing all amphibians
+### Universal tag containing all amphibians
 
 * Axolotl [Minecraft]
 * Frog [Minecraft]
@@ -611,7 +611,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>All Critters</summary>
 
-## Universal tag containing all critters
+### Universal tag containing all critters
 
 * [Sea Slug [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Sea-Slug)
 * Sea Cucumber [Hybrid Aquatic]
@@ -675,7 +675,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Reveal</summary>
 
-### Frozen Ocean Biome Tags
+## Frozen Ocean Biome Tags
 
 <details>
 <summary>Frozen Oceans</summary>
@@ -710,7 +710,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Cold Ocean Biome Tags
+## Cold Ocean Biome Tags
 
 <details>
 <summary>Cold Oceans</summary>
@@ -746,7 +746,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Temperate Ocean Biome Tags
+## Temperate Ocean Biome Tags
 
 <details>
 <summary>Temperate Oceans</summary>
@@ -781,7 +781,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Lukewarm Ocean Biome Tags
+## Lukewarm Ocean Biome Tags
 
 <details>
 <summary>Lukewarm Oceans</summary>
@@ -816,7 +816,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Warm Ocean Tags
+## Warm Ocean Tags
 
 <details>
 <summary>Warm Oceans</summary>
@@ -876,7 +876,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Misc. Deep Sea Biome Tags
+## Misc. Deep Sea Biome Tags
 
 <details>
 <summary>All Trenches</summary>
@@ -912,7 +912,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Beach Biome Tags
+## Beach Biome Tags
 
 <details>
 <summary>Sandy Beaches</summary>
@@ -943,7 +943,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### River Biome Tags
+## River Biome Tags
 
 <details>
 <summary>Rivers</summary>
@@ -984,7 +984,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Other Biome Tags
+## Other Biome Tags
 
 <details>
 <summary>Jungle</summary>
@@ -1073,12 +1073,12 @@ Links to all compatible mods are located at the bottom of the page.
 
 </details>
 
-### Mod Compatibility Biome Tags
+## Mod Compatibility Biome Tags
 
 <details>
 <summary>RR Warm Oceans</summary>
 
-## The tag used by Rainbow Reef for warm oceans
+### The tag used by Rainbow Reef for warm oceans
 * Coral Reef [Hybrid Aquatic]
 
 </details>
@@ -1086,7 +1086,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Moony Biomes</summary>
 
-## The tag used by Fintastic's Moony
+### The tag used by Fintastic's Moony
 * Coral Reef [Hybrid Aquatic]
 * Tide Pools [Hybrid Aquatic]
 
@@ -1095,7 +1095,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Pleco Biomes</summary>
 
-## The tag used by Fintastic's Pleco
+### The tag used by Fintastic's Pleco
 * Tropical River [Hybrid Aquatic]
 
 </details>
@@ -1103,7 +1103,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Arapaima Biomes</summary>
 
-## The tag used by Fintastic's Arapaima
+### The tag used by Fintastic's Arapaima
 * Tropical River [Hybrid Aquatic]
 
 </details>
@@ -1111,7 +1111,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Catfish Biomes</summary>
 
-## The tag used by Fintastic's Catfish
+### The tag used by Fintastic's Catfish
 * Tropical River [Hybrid Aquatic]
 
 </details>
@@ -1119,7 +1119,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Guppy Biomes</summary>
 
-## The tag used by Fintastic's Guppy
+### The tag used by Fintastic's Guppy
 * Tropical River [Hybrid Aquatic]
 
 </details>
@@ -1127,7 +1127,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Minnow Surface Biomes</summary>
 
-## The tag used by Fintastic's Minnow
+### The tag used by Fintastic's Minnow
 * Tropical River [Hybrid Aquatic]
 
 </details>
@@ -1135,13 +1135,13 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>FWShark Biomes</summary>
 
-## The tag used by Fintastic's Freshwater Sharks
+### The tag used by Fintastic's Freshwater Sharks
 * Tropical River [Hybrid Aquatic]
 
 </details>
 </details>
 
-## Compatible Mod Links:
+### Compatible Mod Links:
 
 * [Rainbow Reef](https://www.curseforge.com/minecraft/mc-mods/rainbow-reef)
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)

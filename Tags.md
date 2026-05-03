@@ -1149,9 +1149,9 @@ Links to all compatible mods are located at the bottom of the page.
 </details>
 </details>
 
-### Compatible Mod Links:
+## Compatible Mod Links:
 
-# Creature Mods
+### Creature Mods
 * [Rainbow Reef](https://www.curseforge.com/minecraft/mc-mods/rainbow-reef)
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 * [Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves)
@@ -1159,7 +1159,7 @@ Links to all compatible mods are located at the bottom of the page.
 * [Wonderous Sea](https://www.curseforge.com/minecraft/mc-mods/wonderous-sea-endlessocean)
 * [Bountiful Critters](https://www.curseforge.com/minecraft/mc-mods/bountiful-critters)
 
-## Biome Mods
+### Biome Mods
 * [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
 * [Still Life](https://modrinth.com/datapack/still-life)
 * [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)

@@ -1151,9 +1151,18 @@ Links to all compatible mods are located at the bottom of the page.
 
 ### Compatible Mod Links:
 
+# Creature Mods
 * [Rainbow Reef](https://www.curseforge.com/minecraft/mc-mods/rainbow-reef)
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 * [Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves)
 * [Spawn](https://www.curseforge.com/minecraft/mc-mods/spawn-mod)
 * [Wonderous Sea](https://www.curseforge.com/minecraft/mc-mods/wonderous-sea-endlessocean)
 * [Bountiful Critters](https://www.curseforge.com/minecraft/mc-mods/bountiful-critters)
+
+## Biome Mods
+* [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
+* [Still Life](https://modrinth.com/datapack/still-life)
+* [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)
+* [Biomes We've Gone](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone)
+* [Terrestria](https://www.curseforge.com/minecraft/mc-mods/terrestria)
+* [Wythers Expanded Ecosphere](https://www.curseforge.com/minecraft/mc-mods/expanded-ecosphere)

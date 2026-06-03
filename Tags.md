@@ -92,6 +92,7 @@ Links to all compatible mods are located at the bottom of the page.
 
 * Ratfish [Hybrid Aquatic]
 * Tripod Fish [Hybrid Aquatic]
+* Blobfish [Hybrid Aquatic]
 * Stingray [Hybrid Aquatic]
 * [Triggerfish [Hybrid Aquatic]](https://github.com/hybridlabs/hybrid-aquatic/wiki/Triggerfish)
 * Trevally [Hybrid Aquatic]
@@ -487,6 +488,7 @@ Links to all compatible mods are located at the bottom of the page.
 * Thresher Shark [Hybrid Aquatic]
 * Sixgill Shark [Hybrid Aquatic]
 * Sleeper Shark [Hybrid Aquatic]
+* Goblin Shark [Hybrid Aquatic]
 * Frilled Shark [Alex's Mobs]
 * Hammerhead Shark [Alex's Mobs]
 
@@ -670,6 +672,79 @@ Links to all compatible mods are located at the bottom of the page.
 </details>
 
 # Item Tags
+<details>
+<summary>Reveal</summary>
+
+<details>
+<summary>Lure Items</summary>
+
+* Barbed Hook [Hybrid Aquatic]
+* Glowing Hook [Hybrid Aquatic]
+* Magnet Hook [Hybrid Aquatic]
+* CreeperMagnet Hook [Hybrid Aquatic]
+* Ominous Hook [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Diving Armor</summary>
+
+* #DIVING_HELMET [Hybrid Aquatic]
+* #DIVING_SUIT [Hybrid Aquatic]
+* #DIVING_LEGGINGS [Hybrid Aquatic]
+* #DIVING_BOOTS [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Diving Helmet</summary>
+
+* Diving Helmet [Hybrid Aquatic]
+* Reinforced Diving Helmet [Hybrid Aquatic]
+* Glowing Diving Helmet [Hybrid Aquatic]
+* Copper Diving Helmet [Create]
+* Netherite Diving Helmet [Create]
+* Three-Bolt Helmet [Aquamirae]
+* Diving Helmet [Alex's Caves]
+
+</details>
+
+<details>
+<summary>Diving Suit</summary>
+
+* Diving Suit [Hybrid Aquatic]
+* Reinforced Diving Suit [Hybrid Aquatic]
+* Glowing Diving Suit [Hybrid Aquatic]
+* Copper Backtank [Create]
+* Netherite Backtank [Create]
+* Three-Bolt Chestplate [Aquamirae]
+* Diving Chestplate [Alex's Caves]
+
+</details>
+
+<details>
+<summary>Diving Leggings</summary>
+
+* Diving Leggings [Hybrid Aquatic]
+* Reinforced Diving Leggings [Hybrid Aquatic]
+* Glowing Diving Leggings [Hybrid Aquatic]
+* Three-Bolt Leggings [Aquamirae]
+* Diving Leggings [Alex's Caves]
+
+</details>
+
+<details>
+<summary>Diving Leggings</summary>
+
+* Diving Boots [Hybrid Aquatic]
+* Reinforced Diving Boots [Hybrid Aquatic]
+* Glowing Diving Boots [Hybrid Aquatic]
+* Three-Bolt Boots [Aquamirae]
+* Diving Boots [Alex's Caves]
+
+</details>
+
+</details>
 
 # Biome Tags
 <details>

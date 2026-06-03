@@ -1,4 +1,4 @@
-This is a list of all Entity, Item, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more.
+This is a list of all Entity, Item, Block, Fluid, and Biome tags available in Hybrid Aquatic. Tags are used for food chain systems, mob spawning, and more.
 
 These tags may also include mobs, items, and biomes from other mods.
 Links to all compatible mods are located at the bottom of the page.
@@ -675,16 +675,7 @@ Links to all compatible mods are located at the bottom of the page.
 <details>
 <summary>Reveal</summary>
 
-<details>
-<summary>Lure Items</summary>
-
-* Barbed Hook [Hybrid Aquatic]
-* Glowing Hook [Hybrid Aquatic]
-* Magnet Hook [Hybrid Aquatic]
-* CreeperMagnet Hook [Hybrid Aquatic]
-* Ominous Hook [Hybrid Aquatic]
-
-</details>
+## Diving Armor Tags
 
 <details>
 <summary>Diving Armor</summary>
@@ -734,13 +725,145 @@ Links to all compatible mods are located at the bottom of the page.
 </details>
 
 <details>
-<summary>Diving Leggings</summary>
+<summary>Diving Boots</summary>
 
 * Diving Boots [Hybrid Aquatic]
 * Reinforced Diving Boots [Hybrid Aquatic]
 * Glowing Diving Boots [Hybrid Aquatic]
+* Copper Diving Boots [Create]
+* Netherite Diving Boots [Create]
 * Three-Bolt Boots [Aquamirae]
 * Diving Boots [Alex's Caves]
+
+</details>
+
+## Tool Tags
+
+<details>
+<summary>Lure Items</summary>
+
+* Barbed Hook [Hybrid Aquatic]
+* Glowing Hook [Hybrid Aquatic]
+* Magnet Hook [Hybrid Aquatic]
+* CreeperMagnet Hook [Hybrid Aquatic]
+* Ominous Hook [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Coral Set</summary>
+
+* Coral Axe [Hybrid Aquatic]
+* Coral Pickaxe [Hybrid Aquatic]
+* Coral Blade [Hybrid Aquatic]
+* Coral Shovel [Hybrid Aquatic]
+* Coral Hoe [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Seashell Set</summary>
+
+* Seashell Axe [Hybrid Aquatic]
+* Seashell Pickaxe [Hybrid Aquatic]
+* Seashell Spear [Hybrid Aquatic]
+* Seashell Shovel [Hybrid Aquatic]
+* Seashell Hoe [Hybrid Aquatic]
+* Nautilus Helmet [Hybrid Aquatic]
+* Nautilus Pauldrons [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Turtle Set</summary>
+
+* Turtle Chestplate [Hybrid Aquatic]
+* Turtle Helmet [Minecraft]
+
+</details>
+
+## Effect Tags
+
+<details>
+<summary>Resists Corrosion</summary>
+
+* Reinforced Diving Helmet [Hybrid Aquatic]
+* Reinforced Diving Suit [Hybrid Aquatic]
+* Reinforced Diving Leggings [Hybrid Aquatic]
+* Reinforced Diving Boots [Hybrid Aquatic]
+
+* Diamond Axe[Minecraft]
+* Diamond Pickaxe[Minecraft]
+* Diamond Sword [Minecraft]
+* Diamond Shovel [Minecraft]
+* Diamond Hoe [Minecraft]
+* Diamond Helmet [Minecraft]
+* Diamond Chestplate [Minecraft]
+* Diamond Leggings [Minecraft]
+* Diamond Boots [Minecraft]
+* Golden Axe[Minecraft]
+* Golden Pickaxe[Minecraft]
+* Diamond Sword [Minecraft]
+* Golden Shovel [Minecraft]
+* Golden Hoe [Minecraft]
+* Golden Helmet [Minecraft]
+* Golden Chestplate [Minecraft]
+* Golden Leggings [Minecraft]
+* Golden Boots [Minecraft]
+* Netherite Diving Helmet [Create]
+* Netherite Backtank [Create]
+* Netherite Diving Boots [Create]
+
+</details>
+
+</details>
+
+# Block Tags
+<details>
+<summary>Reveal</summary>
+
+<details>
+<summary>Anemone</summary>
+
+* Anemone [Hybrid Aquatic]
+* Giant Green Anemone [Hybrid Aquatic]
+* Strawberry Anemone [Hybrid Aquatic]
+
+</details>
+
+<details>
+<summary>Kelp</summary>
+
+* Bull Kelp [Hybrid Aquatic]
+* Bull Kelp Plant [Hybrid Aquatic]
+* Sargassum [Hybrid Aquatic]
+* Sargassum Plant [Hybrid Aquatic]
+* Delesseria [Hybrid Aquatic]
+* Delesseria Plant [Hybrid Aquatic]
+* Kelp [Minecraft]
+* Kelp Plant [Minecraft]
+
+</details>
+
+<details>
+<summary>Algivore Edible</summary>
+
+* Grassy Sand [Hybrid Aquatic]
+* Sea Lettuce [Hybrid Aquatic]
+* Tall Sea Lettuce [Hybrid Aquatic]
+* Short Red Algae [Hybrid Aquatic]
+* Red Algae [Hybrid Aquatic]
+* Tall Red Algae [Hybrid Aquatic]
+* Moss Block [Minecraft]
+* Moss Carpet [Minecraft]
+* Mossy Cobblestone [Minecraft]
+* Mossy Cobblestone Stairs [Minecraft]
+* Mossy Cobblestone Slab [Minecraft]
+* Mossy Cobblestone Wall [Minecraft]
+* Mossy Stone Bricks [Minecraft]
+* Mossy Stone Brick Stairs [Minecraft]
+* Mossy Stone Brick Slab [Minecraft]
+* Mossy Stone Brick Wall [Minecraft]
 
 </details>
 

@@ -1,1 +1,1 @@
-Welcome to the Hybrid Aquatic Wiki, currently under construction. The wiki will be properly worked on with the release of our 1.6 update.
+Hybrid Aquatic is a mod that expands on Minecraft's aquatic environments by adding new mobs, blocks, items, and biomes.

@@ -1,4 +1,4 @@
-## Toadfish
+## Blowfish
 | Attributes|  |
 | ----------- | ----------- |
 | Health      | 3.0|
@@ -10,7 +10,7 @@
 | Damage      | 1.0        |
 ***
 ## Spawning
-Toadfish spawn in bright underwater environments in Warm Oceans, between 4-24 blocks below sea level, in groups of 1.
+Blowfishspawn in bright underwater environments in Warm Oceans, between 4-24 blocks below sea level, in groups of 1.
 ***
 ## Drops
 | Item| Chance| Quantity |
@@ -18,6 +18,6 @@ Toadfish spawn in bright underwater environments in Warm Oceans, between 4-24 bl
 | Toadfish | 100%        | 1       |
 ***
 ## Behaviour
-Toadfish are solitary and will not school with other toadfish, preferring to swim alone instead.
-When threatened, toadfish inflate themselves and inflict damage, as well as applying Poison, when collided with.
+Blowfish are solitary and will not school with other toadfish, preferring to swim alone instead.
+When threatened, blowfish inflate themselves and inflict damage, as well as applying Poison, when collided with.
 They also inflict Poison 2 for 10 seconds when hit with an empty hand.
